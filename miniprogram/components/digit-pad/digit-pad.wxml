@@ -1,0 +1,24 @@
+<view class="digit-pad">
+  <view class="display">
+    <block wx:for="{{slots}}" wx:key="index">
+      <view class="slot {{item.filled ? 'filled' : ''}} {{disabled ? 'disabled' : ''}}">
+        {{item.value || '·'}}
+      </view>
+    </block>
+  </view>
+
+  <view class="keys" wx:if="{{!disabled}}">
+    <view class="key" data-digit="1" bindtap="onDigit">1</view>
+    <view class="key" data-digit="2" bindtap="onDigit">2</view>
+    <view class="key" data-digit="3" bindtap="onDigit">3</view>
+    <view class="key" data-digit="4" bindtap="onDigit">4</view>
+    <view class="key" data-digit="5" bindtap="onDigit">5</view>
+    <view class="key" data-digit="6" bindtap="onDigit">6</view>
+    <view class="key" data-digit="7" bindtap="onDigit">7</view>
+    <view class="key" data-digit="8" bindtap="onDigit">8</view>
+    <view class="key" data-digit="9" bindtap="onDigit">9</view>
+    <view class="key key-action" bindtap="onClear">清空</view>
+    <view class="key" data-digit="0" bindtap="onDigit">0</view>
+    <view class="key key-del" bindtap="onDelete">⌫</view>
+  </view>
+</view>

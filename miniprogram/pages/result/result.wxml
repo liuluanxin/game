@@ -1,0 +1,47 @@
+<view class="container result">
+  <view class="badge {{win ? 'win' : 'lose'}}">
+    <text class="badge-text">{{title}}</text>
+    <text class="badge-sub">{{subtitle}}</text>
+  </view>
+
+  <view class="card" wx:if="{{mode === 'single'}}">
+    <view class="row">
+      <text class="label">秘密数字</text>
+      <text class="value secret">{{secret}}</text>
+    </view>
+    <view class="row">
+      <text class="label">猜测次数</text>
+      <text class="value">{{guessCount}}</text>
+    </view>
+    <view class="row">
+      <text class="label">难度</text>
+      <text class="value">{{difficultyLabel}}</text>
+    </view>
+  </view>
+
+  <view class="card" wx:else>
+    <view class="row" wx:if="{{mySecret}}">
+      <text class="label">我设的秘密</text>
+      <text class="value secret">{{mySecret}}</text>
+    </view>
+    <view class="row" wx:if="{{oppSecret}}">
+      <text class="label">对方的秘密</text>
+      <text class="value secret">{{oppSecret}}</text>
+    </view>
+    <view class="row">
+      <text class="label">我的猜测次数</text>
+      <text class="value">{{guessCount}}</text>
+    </view>
+    <view class="row" wx:if="{{roomCode}}">
+      <text class="label">房间码</text>
+      <text class="value">{{roomCode}}</text>
+    </view>
+    <view class="row">
+      <text class="label">难度</text>
+      <text class="value">{{difficultyLabel}}</text>
+    </view>
+  </view>
+
+  <button class="btn btn-primary" bindtap="again">再来一局</button>
+  <button class="btn btn-ghost home" bindtap="goHome">回首页</button>
+</view>

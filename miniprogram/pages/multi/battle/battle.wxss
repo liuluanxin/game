@@ -1,0 +1,41 @@
+.turn-banner {
+  text-align: center;
+  padding: 24rpx;
+  border-radius: 12rpx;
+  font-size: 32rpx;
+  font-weight: 700;
+  margin-bottom: 24rpx;
+}
+
+.turn-banner.mine {
+  background: rgba(61, 214, 198, 0.18);
+  color: #3dd6c6;
+  border: 2rpx solid #3dd6c6;
+}
+
+.turn-banner.theirs {
+  background: rgba(244, 162, 97, 0.12);
+  color: #f4a261;
+  border: 2rpx solid rgba(244, 162, 97, 0.5);
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 26rpx;
+  color: #8b9bb0;
+  margin-bottom: 32rpx;
+}
+
+.histories {
+  margin-top: 28rpx;
+}
+
+.gap {
+  height: 20rpx;
+}
+
+.leave {
+  width: 100%;
+  margin-top: 28rpx;
+}

@@ -1,0 +1,33 @@
+<view class="container battle">
+  <view class="turn-banner {{myTurn ? 'mine' : 'theirs'}}">
+    <text wx:if="{{myTurn}}">轮到你猜了</text>
+    <text wx:else>对方正在思考…</text>
+  </view>
+
+  <view class="meta">
+    <text>{{difficultyLabel}} · {{digits}} 位</text>
+    <text>对手：{{opponentName}}</text>
+  </view>
+
+  <digit-pad
+    digits="{{digits}}"
+    value="{{input}}"
+    disabled="{{!myTurn || finished || submitting}}"
+    bind:change="onPadChange"
+  />
+
+  <button
+    class="btn btn-primary"
+    disabled="{{!myTurn || input.length !== digits || finished || submitting}}"
+    loading="{{submitting}}"
+    bindtap="onSubmit"
+  >提交猜测</button>
+
+  <view class="histories">
+    <guess-history title="我的猜测" list="{{myHistory}}" />
+    <view class="gap"></view>
+    <guess-history title="对方猜测" list="{{oppHistory}}" />
+  </view>
+
+  <button class="btn btn-ghost leave" bindtap="onLeave">离开（判负）</button>
+</view>

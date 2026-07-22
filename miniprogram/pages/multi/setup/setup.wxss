@@ -1,0 +1,30 @@
+.top {
+  margin-bottom: 32rpx;
+}
+
+.status-row {
+  display: flex;
+  gap: 16rpx;
+  margin-bottom: 40rpx;
+}
+
+.chip {
+  flex: 1;
+  text-align: center;
+  padding: 20rpx;
+  border-radius: 12rpx;
+  background: rgba(26, 35, 50, 0.9);
+  border: 2rpx solid #243044;
+  font-size: 26rpx;
+  color: #8b9bb0;
+}
+
+.chip.ok {
+  border-color: #3dd6c6;
+  color: #3dd6c6;
+}
+
+.leave {
+  width: 100%;
+  margin-top: 24rpx;
+}

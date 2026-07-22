@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "设定秘密",
+  "usingComponents": {
+    "digit-pad": "/components/digit-pad/digit-pad"
+  }
+}

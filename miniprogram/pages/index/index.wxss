@@ -1,0 +1,73 @@
+.home {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero {
+  margin: 48rpx 0 64rpx;
+}
+
+.brand {
+  display: block;
+  font-size: 72rpx;
+  font-weight: 800;
+  letter-spacing: 8rpx;
+  color: #e8eef5;
+  line-height: 1.2;
+}
+
+.tagline {
+  display: block;
+  margin-top: 20rpx;
+  font-size: 28rpx;
+  color: #8b9bb0;
+  line-height: 1.5;
+}
+
+.block {
+  margin-bottom: 48rpx;
+}
+
+.diff-row {
+  display: flex;
+  gap: 16rpx;
+}
+
+.diff-item {
+  flex: 1;
+  padding: 28rpx 16rpx;
+  border-radius: 12rpx;
+  background: rgba(26, 35, 50, 0.9);
+  border: 2rpx solid #243044;
+  text-align: center;
+}
+
+.diff-item.active {
+  border-color: #3dd6c6;
+  background: rgba(61, 214, 198, 0.12);
+}
+
+.diff-label {
+  display: block;
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #e8eef5;
+}
+
+.diff-desc {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 22rpx;
+  color: #8b9bb0;
+}
+
+.mode-btn {
+  margin-bottom: 20rpx;
+  width: 100%;
+}
+
+.rules {
+  margin-top: auto;
+  padding-top: 24rpx;
+}

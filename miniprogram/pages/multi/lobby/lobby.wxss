@@ -1,0 +1,60 @@
+.intro {
+  margin-bottom: 40rpx;
+}
+
+.block {
+  margin-bottom: 32rpx;
+}
+
+.divider {
+  text-align: center;
+  color: #5a6b82;
+  font-size: 24rpx;
+  margin: 16rpx 0 40rpx;
+  position: relative;
+}
+
+.code-input {
+  height: 96rpx;
+  background: rgba(26, 35, 50, 0.9);
+  border: 2rpx solid #243044;
+  border-radius: 12rpx;
+  padding: 0 28rpx;
+  font-size: 40rpx;
+  letter-spacing: 12rpx;
+  color: #e8eef5;
+  text-align: center;
+  margin-bottom: 20rpx;
+}
+
+.join-btn {
+  width: 100%;
+}
+
+.waiting {
+  margin-top: 48rpx;
+  padding: 32rpx;
+  background: rgba(26, 35, 50, 0.9);
+  border-radius: 12rpx;
+  border: 1rpx solid #243044;
+  text-align: center;
+}
+
+.code-box {
+  margin: 16rpx 0 24rpx;
+}
+
+.code {
+  display: block;
+  font-size: 64rpx;
+  font-weight: 800;
+  letter-spacing: 16rpx;
+  color: #3dd6c6;
+}
+
+.copy {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 24rpx;
+  color: #8b9bb0;
+}

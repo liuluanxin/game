@@ -1,0 +1,15 @@
+.single .top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 40rpx;
+}
+
+.meta {
+  font-size: 26rpx;
+  color: #8b9bb0;
+}
+
+.submit {
+  width: 100%;
+  margin: 8rpx 0 32rpx;
+}

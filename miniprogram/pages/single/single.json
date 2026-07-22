@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "单人推算",
+  "usingComponents": {
+    "digit-pad": "/components/digit-pad/digit-pad",
+    "guess-history": "/components/guess-history/guess-history"
+  }
+}

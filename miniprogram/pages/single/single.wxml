@@ -1,0 +1,21 @@
+<view class="container single">
+  <view class="top">
+    <text class="meta">{{difficultyLabel}} · {{digits}} 位</text>
+    <text class="meta">第 {{history.length + 1}} 次尝试</text>
+  </view>
+
+  <digit-pad
+    digits="{{digits}}"
+    value="{{input}}"
+    disabled="{{finished}}"
+    bind:change="onPadChange"
+  />
+
+  <button
+    class="btn btn-primary submit"
+    disabled="{{input.length !== digits || finished || submitting}}"
+    bindtap="onSubmit"
+  >提交猜测</button>
+
+  <guess-history title="我的猜测" list="{{history}}" />
+</view>

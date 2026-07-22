@@ -1,0 +1,26 @@
+<view class="container setup">
+  <view class="hint top">
+    为对方设定 {{digits}} 位秘密数字。对方看不到你输入的内容；双方都提交后开局。
+  </view>
+
+  <view class="status-row">
+    <view class="chip {{myReady ? 'ok' : ''}}">我：{{myReady ? '已提交' : '未提交'}}</view>
+    <view class="chip {{oppReady ? 'ok' : ''}}">对方：{{oppReady ? '已提交' : '等待中'}}</view>
+  </view>
+
+  <digit-pad
+    digits="{{digits}}"
+    value="{{input}}"
+    disabled="{{myReady || submitting}}"
+    bind:change="onPadChange"
+  />
+
+  <button
+    class="btn btn-primary"
+    disabled="{{input.length !== digits || myReady || submitting}}"
+    loading="{{submitting}}"
+    bindtap="onSubmit"
+  >{{myReady ? '已提交，等待对方' : '确认秘密数字'}}</button>
+
+  <button class="btn btn-ghost leave" bindtap="onLeave">离开房间</button>
+</view>

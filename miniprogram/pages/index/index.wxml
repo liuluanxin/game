@@ -1,0 +1,32 @@
+<view class="container home">
+  <view class="hero">
+    <text class="brand">数字炸弹</text>
+    <text class="tagline">位置全对才算命中 · 推到最后一位</text>
+  </view>
+
+  <view class="block">
+    <view class="section-title">难度</view>
+    <view class="diff-row">
+      <view
+        wx:for="{{difficulties}}"
+        wx:key="key"
+        class="diff-item {{difficulty === item.key ? 'active' : ''}}"
+        data-key="{{item.key}}"
+        bindtap="onSelectDifficulty"
+      >
+        <text class="diff-label">{{item.label}}</text>
+        <text class="diff-desc">{{item.desc}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="block">
+    <view class="section-title">模式</view>
+    <button class="btn btn-primary mode-btn" bindtap="goSingle">单人推算</button>
+    <button class="btn btn-ghost mode-btn" bindtap="goMulti">双人联网</button>
+  </view>
+
+  <view class="rules hint">
+    <text>规则：只反馈「有几位数字值与位置都正确」。允许重复数字与前导 0。</text>
+  </view>
+</view>

@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "对战中",
+  "usingComponents": {
+    "digit-pad": "/components/digit-pad/digit-pad",
+    "guess-history": "/components/guess-history/guess-history"
+  }
+}

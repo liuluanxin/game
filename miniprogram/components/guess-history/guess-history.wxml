@@ -1,0 +1,14 @@
+<view class="history">
+  <view class="history-head">
+    <text class="title">{{title}}</text>
+    <text class="count">已猜 {{list.length}} 次</text>
+  </view>
+  <scroll-view scroll-y class="list" wx:if="{{list.length}}">
+    <view class="row" wx:for="{{list}}" wx:key="index" wx:for-index="index">
+      <text class="idx">#{{list.length - index}}</text>
+      <text class="guess">{{item.guess}}</text>
+      <text class="hit">命中 {{item.hit}}</text>
+    </view>
+  </scroll-view>
+  <view class="empty" wx:else>还没有猜测记录</view>
+</view>
